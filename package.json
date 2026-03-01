@@ -20,11 +20,11 @@
   "license": "AGPL-3.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/meifangyue/opencode-mem.git"
+    "url": "https://github.com/l11223/opencode-mem.git"
   },
-  "homepage": "https://github.com/meifangyue/opencode-mem#readme",
+  "homepage": "https://github.com/l11223/opencode-mem#readme",
   "bugs": {
-    "url": "https://github.com/meifangyue/opencode-mem/issues"
+    "url": "https://github.com/l11223/opencode-mem/issues"
   },
   "type": "module",
   "exports": {
